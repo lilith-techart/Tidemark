@@ -5,6 +5,16 @@
 <p align="center"><sub><b>SELECTED VISUAL · REAL BLENDER / EEVEE · RUN018</b><br>Research candidate · Art PARTIAL · Human Art PENDING · Promotion NO<br>精选视觉成果，不代表最新实验已通过；不是正式 UE 最终场景。G012 仍为 retained visual baseline。</sub></p>
 <p align="center"><a href="https://lilith-techart.github.io/Tidemark/">交互作品集</a> &nbsp; / &nbsp; <a href="docs/process/10-run014-environment-craft.md">最新制作与边界</a> &nbsp; / &nbsp; <a href="docs/visual-gallery.md">真实 UE / Blender 档案</a> &nbsp; / &nbsp; <a href="docs/status.md">当前状态</a></p>
 
+
+## 2026-12-17 · 可玩原型研发进度 / Playable Prototype
+
+Tidemark 正从环境展示转向验证一段可操控的海岸巡检体验。这条研发线与下方的 Blender 场景档案分开记录，**不替换原有精选画面或环境验收状态**。
+
+- **角色与动作：** 完成第三人称巡检员的起跑、转向、停步及前跳预演，并做了正侧面与半速观察。当前展示证据属于 Blender 动作预演，不是 UE 实机录像。
+- **可交互道具：** 独立制作了风向校准台样件，将底座、旋钮、风向标与状态标旗拆为独立网格，便于分别绑定操作输入与可见反馈。资产已完成 Blender 回读，尚不等于游戏内联动验收通过。
+- **下一步：** 在同一份 UE 工程中验证从进图、移动到操作与反馈的完整流程，再从新打包的游戏录制实际演示。整段路线、校准与主塔联动尚未在本次公开记录中验收。
+
+
 ## 研发迭代图板 / Development Timeline
 
 以下图板由已公开的真实 Blender 研发截图组合展示，按研究阶段排列，并非同机位连续测试，也不代表最终 UE 场景。

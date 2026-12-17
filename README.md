@@ -5,6 +5,31 @@
 <p align="center"><sub><b>SELECTED VISUAL · REAL BLENDER / EEVEE · RUN018</b><br>Research candidate · Art PARTIAL · Human Art PENDING · Promotion NO<br>精选视觉成果，不代表最新实验已通过；不是正式 UE 最终场景。G012 仍为 retained visual baseline。</sub></p>
 <p align="center"><a href="https://lilith-techart.github.io/Tidemark/">交互作品集</a> &nbsp; / &nbsp; <a href="docs/process/10-run014-environment-craft.md">最新制作与边界</a> &nbsp; / &nbsp; <a href="docs/visual-gallery.md">真实 UE / Blender 档案</a> &nbsp; / &nbsp; <a href="docs/status.md">当前状态</a></p>
 
+## 研发迭代图板 / Development Timeline
+
+以下图板由已公开的真实 Blender 研发截图组合展示，按研究阶段排列，并非同机位连续测试，也不代表最终 UE 场景。
+
+<table>
+<tr><td width="50%"><img src="docs/images/overnight-20261018/r1-r5-comparison.webp" alt="R1 to R5 rock iteration"><br><b>01 · 岩岛形态迭代 / R1–R5</b></td><td width="50%"><img src="docs/images/settlement-20261019/art-hero.webp" alt="Settlement look development"><br><b>02 · 聚落与建筑布局 / LookDev</b></td></tr>
+<tr><td><img src="docs/images/run014/facade.webp" alt="Facade development"><br><b>03 · 建筑工艺 / RUN014</b></td><td><img src="docs/images/run016/foreground.webp" alt="Foreground asset refinement"><br><b>04 · 近景资产深化 / RUN016</b></td></tr>
+<tr><td colspan="2"><img src="docs/images/selected-20261105/hero.webp" alt="Selected Blender render"><br><b>05 · 精选视觉 / RUN018</b></td></tr>
+</table>
+
+## 制作流程 / Production Pipeline
+
+**空间规划 → 几何建模 → High/Low → UV → Bake → PBR → 场景安装 → 独立回读 → 固定机位评审 → UE 接口研究**
+
+<table><tr><td width="50%"><img src="docs/images/run014/pipeline.webp" alt="High low UV bake samples"><br>建筑与岩石样板 / RUN014</td><td width="50%"><img src="docs/images/run016/pipeline.webp" alt="Foreground asset pipeline"><br>近景资产工艺 / RUN016</td></tr></table>
+
+- [几何与回读验证](docs/process/08-cb-continuous-rock-research.md)
+- [建筑样板与烘焙](docs/process/10-run014-environment-craft.md)
+- [近景 PBR 工艺](docs/process/11-run016-foreground-pbr.md)
+- [真实 UE 接口研究](docs/process/07-world-art-002-real-ue-engineering.md)
+
+本次仅重新组织已有公开图像与脱敏技术摘要，不新增原始资产、私有代码或未审核资料。各阶段的艺术与技术验收边界沿用下方历史记录。
+
+---
+
 ## 精选视觉 / 从海港氛围，到可审查的资产工艺
 
 奶油色拱窗、开启百叶、弧面叠瓦、木廊与蓝绿布棚构成聚落语言；前景灯笼、木桶和栈桥引导视线走向灯塔。封面选自 RUN018 的真实独立重载渲染，仅进行尺寸压缩，没有 AI 重绘或后期修形。

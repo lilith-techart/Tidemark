@@ -1,14 +1,22 @@
 <p align="center"><sub>COASTAL WORLDBUILDING · ENVIRONMENT ART × TECHNICAL ART</sub></p>
 <h1 align="center">T I D E M A R K</h1>
 <p align="center"><b>Coastal Worlds, Measured.</b><br>热带灯塔聚落 · 逐件制作的建筑语言 · 有据可查的环境研究</p>
-<p align="center"><a href="https://lilith-techart.github.io/Tidemark/#selected-visual"><img src="docs/images/selected-20261105/hero.webp" width="1120" alt="RUN018 real Blender tropical harbor render with arched village windows curved tiles timber pier and warm lantern"></a></p>
-<p align="center"><sub><b>SELECTED VISUAL · REAL BLENDER / EEVEE · RUN018</b><br>Research candidate · Art PARTIAL · Human Art PENDING · Promotion NO<br>精选视觉成果，不代表最新实验已通过；不是正式 UE 最终场景。G012 仍为 retained visual baseline。</sub></p>
-<p align="center"><a href="https://lilith-techart.github.io/Tidemark/">交互作品集</a> &nbsp; / &nbsp; <a href="docs/process/10-run014-environment-craft.md">最新制作与边界</a> &nbsp; / &nbsp; <a href="docs/visual-gallery.md">真实 UE / Blender 档案</a> &nbsp; / &nbsp; <a href="docs/status.md">当前状态</a></p>
+<p align="center"><a href="docs/process/13-world-reconstruction.md"><img src="docs/images/world-20261215/harbour.jpg" width="1120" alt="Tidemark 港口：由木栈桥望向灯塔、台地聚落与远岛"></a></p>
+<p align="center"><sub><b>WORLD RECONSTRUCTION · 2026-12-15</b><br>Three.js 环境候选实景 · 非 UE 最终画面</sub></p>
+<p align="center"><a href="https://lilith-techart.github.io/Tidemark/">交互作品集</a> &nbsp; / &nbsp; <a href="docs/process/13-world-reconstruction.md">最新制作与边界</a> &nbsp; / &nbsp; <a href="docs/visual-gallery.md">真实 UE / Blender 档案</a> &nbsp; / &nbsp; <a href="docs/status.md">当前状态</a></p>
 
 
-## 2026-12-17 · 可玩原型研发进度 / Playable Prototype
+## 世界重构 / From Art Blockout to Playable Space
 
-Tidemark 正从环境展示转向验证一段可操控的海岸巡检体验。这条研发线与下方的 Blender 场景档案分开记录，**不替换原有精选画面或环境验收状态**。
+**构图与路线 → 九个独立场景模块 → GLB 导出与 Blender 回读 → 地面支撑前后对照 → UE 5.6.1 路线检查。**
+
+[看研发工作流、实测边界与图像来源](docs/process/13-world-reconstruction.md)
+
+<table><tr><td width="50%"><img src="docs/images/world-20261215/support-comparison.jpg" alt="Three.js 场景支撑前后对照"><br>同机位看岩脚、柱脚和地面接触</td><td width="50%"><img src="docs/images/world-20261215/ue-route.jpg" alt="UE 鸟瞰检查图与路线叠图"><br>在 UE 中独立核对空间与路线</td></tr></table>
+
+## 2026-12-17 · 可玩原型研发记录 / Playable Prototype
+
+Tidemark 正从环境展示转向验证一段可操控的海岸巡检体验。这条研发线与下方的 Blender 场景档案分开记录，**不将动作预演当作环境验收**。
 
 - **角色与动作：** 完成第三人称巡检员的起跑、转向、停步及前跳预演，并做了正侧面与半速观察。当前展示证据属于 Blender 动作预演，不是 UE 实机录像。
 - **可交互道具：** 独立制作了风向校准台样件，将底座、旋钮、风向标与状态标旗拆为独立网格，便于分别绑定操作输入与可见反馈。资产已完成 Blender 回读，尚不等于游戏内联动验收通过。
@@ -42,7 +50,7 @@ Tidemark 正从环境展示转向验证一段可操控的海岸巡检体验。�
 
 ## 精选视觉 / 从海港氛围，到可审查的资产工艺
 
-奶油色拱窗、开启百叶、弧面叠瓦、木廊与蓝绿布棚构成聚落语言；前景灯笼、木桶和栈桥引导视线走向灯塔。封面选自 RUN018 的真实独立重载渲染，仅进行尺寸压缩，没有 AI 重绘或后期修形。
+奶油色拱窗、开启百叶、弧面叠瓦、木廊与蓝绿布棚构成聚落语言；前景灯笼、木桶和栈桥引导视线走向灯塔。下方历史精选选自 RUN018 的真实独立重载渲染，仅进行尺寸压缩，没有 AI 重绘或后期修形。
 
 [精选图像、局部与边界](docs/process/12-selected-visuals.md) · [交互展示](https://lilith-techart.github.io/Tidemark/#selected-visual)
 

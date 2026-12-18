@@ -1,10 +1,12 @@
 <p align="center"><sub>COASTAL WORLDBUILDING · ENVIRONMENT ART × TECHNICAL ART</sub></p>
 <h1 align="center">T I D E M A R K</h1>
 <p align="center"><b>Coastal Worlds, Measured.</b><br>热带灯塔聚落 · 逐件制作的建筑语言 · 有据可查的环境研究</p>
-<p align="center"><a href="docs/process/13-world-reconstruction.md"><img src="docs/images/world-20261215/harbour.jpg" width="1120" alt="Tidemark 港口：由木栈桥望向灯塔、台地聚落与远岛"></a></p>
-<p align="center"><sub><b>WORLD RECONSTRUCTION · 2026-12-15</b><br>Three.js 环境候选实景 · 非 UE 最终画面</sub></p>
+<p align="center"><a href="docs/process/13-world-reconstruction.md"><img src="docs/images/world-20261215/ue-boardwalk.jpg" width="1120" alt="UE 角色视角：木栈桥、浅海和远处的灯塔聚落"></a></p>
+<p align="center"><sub><b>WORLD RECONSTRUCTION · 2026-12-15</b><br>UE 5.6.1 实际角色视角 · 独立环境研发候选</sub></p>
 <p align="center"><a href="https://lilith-techart.github.io/Tidemark/">交互作品集</a> &nbsp; / &nbsp; <a href="docs/process/13-world-reconstruction.md">最新制作与边界</a> &nbsp; / &nbsp; <a href="docs/visual-gallery.md">真实 UE / Blender 档案</a> &nbsp; / &nbsp; <a href="docs/status.md">当前状态</a></p>
 
+
+[研发总索引](docs/process/15-research-index.md) · [工具研发与验证](docs/process/14-production-tooling.md)
 
 ## 世界重构 / From Art Blockout to Playable Space
 
